@@ -1,0 +1,39 @@
+# =============================================================
+# Docling NLP Demo - Python Dependencies
+# =============================================================
+
+# --- Core Docling libraries ---
+# Main document parsing engine (PDF, DOCX, PPTX, HTML, images, etc.)
+docling>=2.5.0
+
+# NLP entity/relation extraction — has a C++ core compiled via pybind11
+docling-nlp>=0.5.0
+
+# --- GUI Framework ---
+# Streamlit: preferred Python GUI framework per project conventions
+streamlit>=1.35.0
+
+# --- Data handling ---
+pandas>=2.0.0
+numpy>=1.24.0
+
+# --- Visualization ---
+plotly>=5.17.0
+altair>=5.0.0
+
+# --- File processing support ---
+python-magic>=0.4.27
+Pillow>=10.0.0
+
+# --- Output / Export ---
+openpyxl>=3.1.0    # Excel export
+markdown>=3.5.0    # Markdown rendering utilities
+
+# --- Testing ---
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# --- Utilities ---
+python-dotenv>=1.0.0
+loguru>=0.7.0
+pydantic>=2.0.0

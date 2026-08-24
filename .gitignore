@@ -1,0 +1,77 @@
+# Environment files
+.env
+*.env
+
+# Virtual environments
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Output and input content (keep folder structure, ignore content)
+output/*
+!output/.gitkeep
+input/*
+!input/.gitkeep
+!input/sample_text.txt
+!input/sample_document.md
+!input/docling_nlp_readme.md
+
+# Folders starting with underscore
+_*/
+_sources/
+_images/
+_docs/
+
+# Binary / compiled artifacts
+*.onnx
+*.onnx.data
+*.so
+*.tgz
+*.tar.gz
+*.zip
+*.dylib
+
+# Node
+node_modules/
+
+# Playwright
+.playwright-mcp/
+
+# Python packaging / caching
+dist/
+build/
+*.egg-info/
+.eggs/
+*.egg
+pip-wheel-metadata/
+
+# pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+*.cover
+.hypothesis/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.DS_Store
+Thumbs.db
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# Streamlit cache
+.streamlit/
+
+# Docling model cache
+.cache/
+docling_models/
